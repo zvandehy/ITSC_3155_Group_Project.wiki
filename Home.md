@@ -1,0 +1,1 @@
+This project is a digital wishlist system that keeps track of who is getting what for whom in order to prevent duplicate gifts.
